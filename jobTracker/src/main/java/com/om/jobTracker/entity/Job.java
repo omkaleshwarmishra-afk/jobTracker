@@ -3,6 +3,7 @@ package com.om.jobTracker.entity;
 import jakarta.persistence.*;
 
 @Entity
+@Table(name = "jobs")
 public class Job {
 
     @Id
